@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+drone_env/
+.ipynb_checkpoints/
+
+# Datasets (Extremely large - must be ignored!)
+datasets/
+*.zip
+
+# User configurations & system logs
+.system_generated/
+*.log
+.vscode/
+
+# PyTorch/SITL temp files
+*.elf
+*.eep
+*.hex
+*.bin
